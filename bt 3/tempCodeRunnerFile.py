@@ -1,0 +1,1 @@
+return reverse_code(code[1:]) + code[0]
